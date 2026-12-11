@@ -1,0 +1,14 @@
+{
+  "name": "my-simple-app",
+  "version": "1.0.0",
+  "description": "Ung dung Android don gian",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "echo Building web assets..."
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.0.0"
+  }
+}
