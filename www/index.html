@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>App Đơn Giản</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+      background: #f4f6f9;
+    }
+    .box {
+      background: #fff;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    button {
+      font-size: 18px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      background: #16a34a;
+      color: #fff;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Xin chào!</h2>
+    <p>Số lần bấm: <strong id="count">0</strong></p>
+    <button onclick="tangSo()">Bấm vào đây</button>
+  </div>
+  <script>
+    let n = 0;
+    function tangSo() {
+      n++;
+      document.getElementById("count").innerText = n;
+    }
+  </script>
+</body>
+</html>
